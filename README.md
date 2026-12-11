@@ -26,6 +26,7 @@
 
 - 🛡️ Security engineer with **8+ years** across cybersecurity, enterprise infrastructure and network security
 - 🏢 Running threat detection and endpoint defence for **~50 managed enterprise tenants** at an Australian MSSP
+- 🏆 **Titan of the Year 2026** — TGT Global
 - 🤖 Moving into **AI security** — securing LLM and agentic workloads, and using AI to make SOC work faster without making it sloppier
 - 🛠️ I build what I need: SOC automation pipelines, KQL libraries, Claude Agent Skills, and full-stack apps on TypeScript + Supabase
 - 🧱 Came up through infrastructure (Windows Server, AD, VMware, backup/DR) — which is what turns a three-hour incident into a five-minute false positive
@@ -123,7 +124,8 @@
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Auvik](https://img.shields.io/badge/Auvik-00A0DF?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![ConnectWise](https://img.shields.io/badge/ConnectWise-1F4E79?style=flat-square)
+![Halo PSA](https://img.shields.io/badge/Halo_PSA-2B2D42?style=flat-square)
+![ConnectWise](https://img.shields.io/badge/ConnectWise_RMM-1F4E79?style=flat-square)
 ![Inforcer](https://img.shields.io/badge/Inforcer-263238?style=flat-square)
 
 <br/>
